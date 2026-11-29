@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Условия использования — Судоку</title>
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --text: #26231f;
+    --muted: #6b655c;
+    --accent: #2f6f5e;
+    --accent-soft: #e3efeb;
+    --border: #e4dfd6;
+    --link: #2f6f5e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --card: #1f2228;
+      --text: #e8e6e1;
+      --muted: #a09a90;
+      --accent: #6fc0aa;
+      --accent-soft: #243530;
+      --border: #2d3138;
+      --link: #6fc0aa;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: 0 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    border-radius: 18px;
+    padding: 28px 22px 32px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+  }
+  @media (max-width: 480px) {
+    main { margin-top: 12px; padding: 22px 18px 26px; border-radius: 16px; }
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .brand .grid {
+    width: 28px; height: 28px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 2px;
+  }
+  .brand .grid span { background: var(--accent); border-radius: 3px; opacity: .85; }
+  h1 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin: 0 0 8px;
+    letter-spacing: -.01em;
+  }
+  .edition {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin: 0 0 20px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 30px 0 10px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p { margin: 0 0 12px; }
+  a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; word-break: break-word; }
+  code {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  footer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><div class="grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>Судоку — подсказки с объяснением</div>
+  <h1>Условия использования</h1>
+  <div class="edition">Редакция 2026-11-29.1</div>
+
+  <p>Игра «Судоку — подсказки с объяснением» (пакет <code>ru.tsarrr.sudoku</code>, далее — «Игра») разработана Сарафановым Валерием Михайловичем (далее — «Разработчик»). Условия относятся к приложению <code>ru.tsarrr.sudoku</code>. Нажимая «Подтвердить» в окне при первом запуске, вы принимаете настоящие Условия и подтверждаете, что ознакомились с <a href="privacy-policy.html">Политикой конфиденциальности</a>.</p>
+
+  <h2>1. Игра и прогресс</h2>
+  <p>Игра предназначена для личного использования. Партии, рекорды и настройки сохраняются на устройстве. Удаление Игры или её данных может удалить прогресс. Разработчик не хранит прогресс на сервере и не гарантирует его восстановление.</p>
+  <p>Игровой процесс работает без подключения к интернету. Интернет нужен для показа рекламы, сбора статистики и открытия документов по ссылкам.</p>
+
+  <h2>2. Реклама</h2>
+  <p>Игра бесплатна и содержит рекламу. Реклама показывается только при согласии на обработку персональных данных; при отзыве согласия реклама не отображается. Рекламу предоставляет ООО «ЯНДЕКС» по своим правилам; Разработчик не контролирует содержание объявлений.</p>
+  <p>Не допускаются вмешательство в работу Игры, накрутка рекламных показов, выдача себя за Разработчика.</p>
+
+  <h2>3. Обновления и поддержка</h2>
+  <p>Разработчик вправе выпускать обновления Игры. Новые редакции настоящих Условий публикуются по тому же адресу; при изменениях, затрагивающих права пользователя, Игра покажет уведомление.</p>
+  <p>По вопросам и сообщениям об ошибках: <a href="mailto:my@tsarrr.ru">my@tsarrr.ru</a>. Укажите модель устройства и версию Игры. Не отправляйте пароли и платёжные данные.</p>
+
+  <h2>4. Применимое право</h2>
+  <p>Настоящие Условия применяются с учётом обязательных требований законодательства Российской Федерации. Права потребителя, установленные законом, сохраняются.</p>
+</main>
+<footer><a href="privacy-policy.html">Политика конфиденциальности</a></footer>
+</body>
+</html>
